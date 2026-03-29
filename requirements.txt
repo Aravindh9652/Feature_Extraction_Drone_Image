@@ -1,0 +1,8 @@
+torch
+torchvision
+rasterio
+numpy
+matplotlib
+tqdm
+segmentation-models-pytorch
+Pillow
